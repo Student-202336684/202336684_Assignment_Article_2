@@ -5,133 +5,218 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title> Student_202336684_1  </title> 
 <style>
- iframe { vertical-align:bottom; } 
+  :root{--muted:#6b7777}
+iframe { 
+vertical-align: bottom;
+max-width: 100%;
+display: block;
+margin: 25px 0;
+padding: 15px;
+background-color: #f7f9f9;
+border: 1px solid #e1eaea !important;
+box-sizing: border-box;
+} 
   body {
-    background-color: #f0f5f5; /* Side margins-adjust as needed */
+    background-color: #f0f5f5; 
     margin: 0;
-    font-family: 'Times New Roman';
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222b2b;
   }
 
   .top-bar {
     width: 100%;
-    background-color: #e1eaea; /* Adjust as needed */
-    color: #ffffff;            /* White background */
+    background-color: #e1eaea; 
+    color: #ffffff;           
     padding: 50px;
     box-sizing: border-box;
     text-align: center;
   }
+  .byline {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 1000px;
+    margin: 12px auto 0;
+  }
 
   .top-bar h1 {
     color: #222b2b;
-    font-family: 'Times New Roman';
-    font-size: 22px;
-    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    max-width: 800px;
+    margin: 0 auto;
     font-weight: 500;
   }
 
-  .main-content {
-    background-color: #ffffff; /* White background  */
-    margin: 0 100px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
+  .each-content {
+    background-color: #ffffff; 
+    margin: 0 0 20px;          
     padding: 30px;
     box-sizing: border-box;
   }
 
-  .content-two {
-        background-color: #ffffff; /* White background  */
-    margin: 0 100px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
-    padding: 30px;
-    box-sizing: border-box;
+  .hero-content {
+    max-width: 1000px;
+    margin: 20px auto;
   }
 
-  .content-three {
-        background-color: #ffffff; /* White background  */
-    margin: 0 100px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
-    padding: 30px;
-    box-sizing: border-box;
+  h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 26px;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e1eaea;
   }
 
-   .content-four {
-        background-color: #ffffff; /* White background  */
-    margin: 0 100px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
-    padding: 30px;
-    box-sizing: border-box;
+  .layout {
+    display: grid;
+    grid-template-columns: 180px 1fr; 
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto; 
   }
+nav {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  border-right: 2px solid #e1eaea;
+  padding-right: 15px;
+  position: sticky;
+  top: 20px;
+  align-self: start;
+}
 
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
 
-   .content-five {
-        background-color: #ffffff; /* White background  */
-    margin: 0 100px;           /* 250px side margins inlight green */
-    min-height: calc(100vh - 70px);
-    padding: 30px;
-    box-sizing: border-box;
-  }
-  
+nav li {
+  margin-bottom: 12px;
+} 
+
+nav a { 
+  text-decoration: none;
+  color: #222b2b;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav h2 {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e1eaea;
+}
+
   @media (max-width: 900px) {
-    .main-content {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
+    .each-content {
+      margin: 0 0 20px; 
     }
+    .layout {
+      grid-template-columns: 1fr; 
+    } 
+    nav {
+      position: static; 
+    } 
+
   }
-
-   @media (max-width: 900px) {
-    .content-two {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
-    }
-
-   @media (max-width: 900px) {
-    .content-three {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
-    }
-   
-    @media (max-width: 900px) {
-    .content-four {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
-    }
-
-    @media (max-width: 900px) {
-    .content-five {
-      margin: 0 20px; /* This adjusts side margins on smaller screens */
-    }
-    </style>
+ 
+    .hero { max-width: 960px; margin: 0 auto 2rem; }
+.hero img { width: 100%; height: auto; display: block; }
+.hero figcaption {
+  font: 0.85rem/1.4 system-ui, sans-serif;
+  color: var(--muted);
+  padding: 0.5rem 1.5rem 0;
+}
+</style>
 
 </head>
 <body>
+ <div class="top-bar">
+    <h1> Scotland's Independent Schools: A privilege reserved for the wealthiest ? </h1>
+    <p class="byline"> By Student 202336684 | Published: 2026-12-03</p>
+ </div> 
+  <div class = "each-content hero-content"> 
 
-<div class="top-bar"> 
-<h1> Scotland’s Independent Schools: The True Cost of Private Schooling? </h1>
-</div>
-<div class = "main-content"> 
-<p>Private Schooling has become an increasingly desirable choice for parents in the UK. Often boosting more extensive curriculums, higher academic attainment with smaller class sizes, greater funding, and greater extracurricular experiences, children attending independent schools often have an advantage over their state school counterparts. But with the introduction of VAT on already soaring school fees, are independent schools becoming increasingly out of reach for the majority? </p>
-<p>On January 1, 2025, the UK government introduced VAT on all education and boarding fees towards independent schools at the standard rate of 20%. With the aim of increasing national revenue, some of which returned to improving state school conditions, and ensuring a fair and robust education quality across the country.  </p>
-<p> 96% of Scotland’s population are in state-funded education. There are just 85 independent schools registered in Scotland, with a total of 25, 919 pupils as of 2025. Those however in private education benefit from numerous advantages. </p>
-</div>
+   <figure class="hero">
+  <img src="https://www.thescottishsun.co.uk/wp-content/uploads/sites/2/2025/08/crop-15169772.jpg?quality=90&strip=all" alt="Pupils in a school corridor">
+  <figcaption>Ayrshire's secondary schools are falling behind.</figcaption>
+</figure>
+  </div>
 
-<div class="content-two"> 
- <p> BENEFITS </p>
-</div>
-
-<div class="content-three"> 
-<h1> Where are Scotland's private schools ? </h1>
+  <div class="layout">  
+  
+    <nav>
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#Private_School_Location"> Where are Scotland's Independent Schools Located? </a></li>
+        <li><a href="#Private_School__Power"> The true power of private school </a></li>
+        <li><a href="Private_School_Cost"> The true cost of private school</a></li>
+        <li><a href="#Student_Safety"> Student safety on campus </a></li>
+      </ul>
+    </nav>
+  <div class ="each-content"> 
+    <h2 id="Introduction"> Introduction </h2>
+    <p> Private Schooling has become an increasingly desirable choice for parents in the UK. Often boosting more extensive curriculums, higher academic attainment with smaller class sizes, greater funding, and greater extracurricular experiences, children attending independent schools often have an advantage over their state school counterparts. But with the introduction of VAT on already soaring school fees, are independent schools becoming increasingly out of reach for the majority</p>
+    
  
- <p> With the majority of Scotland’s independent schools concentrated on Scotland’s central belt, a total of 19 are found in Edinburgh. For many others in Scotland, this may restrict access to particular levels of education highlighting potential geographical and social inequalities in the country.  </p>
-</div>
+  <div class ="each-content"> 
+    <p> On January 1, 2025, the UK government introduced VAT on all education and boarding fees towards independent schools at the standard rate of 20%. With the aim of increasing national revenue, some of which returned to improving state school conditions, and ensuring a fair and robust education quality across the country. </p>
+    <p>96% of Scotland’s population are in state-funded education. There are just 85 independent schools registered in Scotland, with a total of 25, 919 pupils as of 2025. Those however in private education benefit from numerous advantages. </p>
+    <h2> The Benefits of Private Schools</h2>
+   <div class="flourish-embed flourish-cards" data-src="visualisation/31165690"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31165690/thumbnail" width="100%" alt="cards visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31165690"><a href="https://public.flourish.studio/visualisation/31165690/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31165690/visualisation.json?ref=embed-script</a></div>
+    <p> In comparison to many state schools, private schools offer a range of benefits, often as a result of increased funding. Many schools maintain a high standard of academic attainment which, through smaller class sizes, flexible curriculums, and more equipped facilities, pupils often exceed. In fact, private school pupils are twice as likely to attend university in comparison to their state school peers, with a 10% increased chance of being accepted into their desired programme. </p>
+    <p> With many schools fostering a close-knit community of proud alumni, privately education students are often exposed to career and network opportunities earlier than many. </p>
+    
+  </div>
 
-<div class="content-four"> 
-<h1> The True Power of Private School </h1>
-<p>Just 7% of the UK’s general population attend private school, a figure decreasing to just 4% for Scotland’s population. Despite this, private school alumni dominate top institutions in sectors including business, media, and politics. Of the Financial Times Stock Index top 100 Ceo’s (FTSE100), over 37% were educated in private UK institutions. Approximately 65% of the FTSE100 chair members were privately educated, with almost half attending Oxbridge for higher education. In the media industry, private school alumni account for 50% of newspaper columnists, 47% of political commentators, 38% of BBC executives. A 2025 report by the Sutton Trust found that 52% of the Shadow cabinet and the House of Lords respectively was made up of independent school scholars. </p>
-<p> Not only are pupils benefitting from better opportunities during schooling years, but also for future/prospective careers having greater career support and networking opportunities than their state-school peers. </p>
+  
+<div class = "each-content"> 
+  <h2 id="Private_School_Location"> Where are Scotland's Independent Schools Located? </h2>
+ <p> The majority of Scotland’s independent schools are concentrated on Scotland’s central belt, 18 of which are found in Edinburgh. For many others in Scotland, this may restrict access to particular levels of education highlighting potential geographical and social inequalities in the country.   </p>
+ <iframe src="https://uploads.knightlab.com/storymapjs/9541fa57a3e241b386dbbeed9bfc2044/where-are-scotland-s-private-schools/index.html" frameborder="0" width="100%" height="600"></iframe>
+ <p> More affluent areas of Scotland such as Edinburgh’s City Centre and Glasgow West End are often in closer proximity to independent schools, meaning many are not only financially out of reach for some, but also geographically removed, making education more exclusive.   </p>
+
+
+
+</div>
+<div class = "each-content"> 
+  <h2 id="Private_School_Power"> The True Power of Private School </h2>
+
+  <p>Just 7% of the UK’s general population attend private school, a figure decreasing to just 4% for Scotland’s population. Despite this, private school alumni dominate top institutions in sectors including business, media, and politics. Of the Financial Times Stock Index top 100 Ceo’s (FTSE100), over 37% were educated in private UK institutions. Approximately 65% of the FTSE100 chair members were privately educated, with almost half attending Oxbridge for higher education. In the media industry, private school alumni account for 50% of newspaper columnists, 47% of political commentators, 38% of BBC executives. A 2025 report by the Sutton Trust found that 52% of the Shadow cabinet and the House of Lords respectively was made up of independent school scholars. </p>
+
 <p> Not only are pupils benefitting from better opportunities during schooling years, but also for future/prospective careers having greater career support and networking opportunities than their state-school peers.  </p>
+
+
 </div>
 
-<div class="content-five"> 
- <h1> The True Cost of Private School</h1>
- <p>Attending independent schools is becoming increasingly expensive. Tuition fees along cost an average of… in Scotland with the most expensive school, Fettes College in Edinburgh, charging an average of £29,925 per year, increasing to £36, 495 for boarding students. Additional costs including school and sports uniforms, transport, and extracurricular and experiences often boost the total cost of education, now fuelled even more so by new tax requirements. Many schools require a registration fee, generally ranging from £100 to £500, and increasing to £1,000 for more elite institutions. Reaching such fees is becoming increasingly out of reach for the majority of Scotland, with the average national income in Scotland identified at £41, 466 as of 2025. </p>
+<div class = "each-content"> 
+  <h2 id="Private_School_Cost"> The True Cost of Private School </h2>
+<p> Attending independent schools is becoming increasingly expensive. Tuition fees along cost an average of… in Scotland with the most expensive school, Fettes College in Edinburgh, charging an average of £29,925 per year, increasing to £36, 495 for boarding students. Additional costs including school and sports uniforms, transport, and extracurricular and experiences often boost the total cost of education, now fuelled even more so by new tax requirements. Many schools require a registration fee, generally ranging from £100 to £500, and increasing to £1,000 for more elite institutions. Reaching such fees is becoming increasingly out of reach for the majority of Scotland, with the average national income in Scotland identified at £41, 466 as of 2025. </p>
 <iframe title="UK Private School Fees Increase" aria-label="Grouped Bars" id="datawrapper-chart-9Rz0x" src="https://datawrapper.dwcdn.net/9Rz0x/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="732" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
-<p>The Edinburgh Academy recently entered news headlines with several allegations of sexual, physical and emotional abuse occurring within the academy over four decades. The Scottish Child Abuse Inquiry (SCAI) presented numerous findings of child sexual abuse, extreme physical violence, and psychological torment carried out by school staff until as recent as 1990.  Lady Smith, chair of the SCAI, found multiple accounts of abuse occurred between children, with a school culture encouraging assault, bullying and molestation carried out by pupils themselves.  </p>
-<p>Iain Wares, one of the few identified perpetrators of abuse, was a teacher at the academy as well as Fettes College and found to have abused children as young as nine years old.  Wares, now 87, faces 90 charges of historic sexual abuse and is awaiting extradition from South Africa to be tried in Scotland.  </p>
-<p> Reports of racism, misogyny, homophobia and severe bullying were identified within the school, even occurring within the junior school. Similar allegations recently arose from other institutions such as Loretto School and Fettes College. </p>
+<p> The introduction of tax on private education was established with honourable intentions, however it may not have been as great for Scotland itself, but instead thrusting further costs upon state sector whilst pricing many others out of the opportunity of private school education. The Scottish Council of Independent Schools (SCIS) found a 10% decrease in pupils attending independent schools in Scotland. Projections by the SCIS predict that, if similar decreasing effects occur, the introduction of VAT will in fact begin to cost the state education sector by the 2026/27 academic year. </p>
+</div>
 
- <p> With monetary costs increasing, attending an independent school is becoming a privilege seemingly reserved for only the wealthiest in Scotland. The benefits of this line of schooling are proving attractive for numerous prospective parents. However, the significance of such violent and abusive histories in many institutions raises questions about the true cost of private education.  </p>
+<div class = "each-content"> 
+  <h2 id="Student_Safety"> Student Safety on Campus </h2>
+  <p> The Edinburgh Academy recently entered news headlines with several allegations of sexual, physical and emotional abuse occurring within the academy over four decades. The Scottish Child Abuse Inquiry (SCAI) presented numerous findings of child sexual abuse, extreme physical violence, and psychological torment carried out by school staff until as recent as 1990.  Lady Smith, chair of the SCAI, found multiple accounts of abuse occurred between children, with a school culture encouraging assault, bullying and molestation carried out by pupils themselves.  </p>
+  <p> Iain Wares, one of the few identified perpetrators of abuse, was a teacher at the academy as well as Fettes College and found to have abused children as young as nine years old.  Wares, now 87, faces 90 charges of historic sexual abuse and is awaiting extradition from South Africa to be tried in Scotland.  </p>
+  <p> Reports of racism, misogyny, homophobia and severe bullying were identified within the school, even occurring within the junior school. Similar allegations recently arose from other institutions such as Loretto School and Fettes College.  </p>
+  <p> With monetary costs increasing, attending an independent school is becoming a privilege seemingly reserved for only the wealthiest in Scotland. The benefits of this line of schooling are proving attractive for numerous prospective parents. However, the significance of such violent and abusive histories in many institutions raises questions about the true cost of private education.  </p>
+
+
+  </div>
+  </div>
+  </div>
+</body>
+</html>
